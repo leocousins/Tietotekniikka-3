@@ -9,4 +9,4 @@ Leo Cousins, Misto Pantzar
 
 | Havainto ja merkitys | Toimenpide ja järjestys | Vastuu ja työmäärä | Onnistumiskriteeri ja tarkistustapa |
 |---|---|---|---|
-| Automaattiset ilmoitukset tekevät kasvien tilojen seuraamisesta helpompaa | Täydennä | Täydennä | Automaattinen ilmoitus kun kasvi siirtyy hälytytilaan  |
+| Automaattiset ilmoitukset tekevät kasvien tilojen seuraamisesta helpompaa | Täydennä | Täydennä | Automaattinen ilmoitus kun kasvi siirtyy hälytystilaan  |
