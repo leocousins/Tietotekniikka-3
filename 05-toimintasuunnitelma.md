@@ -6,3 +6,6 @@
 
 ## Toimenpiteet
 
+| Havainto ja merkitys | Toimenpide ja järjestys | Vastuu ja työmäärä | Onnistumiskriteeri ja tarkistustapa |
+|---|---|---|---|
+| Täydennä | Täydennä | Täydennä | Täydennä |
