@@ -4,9 +4,9 @@
 Leo Cousins, Misto Pantzar
 
 ## Palautteen analyysi ja kehityskohteiden tärkeysjärjestys
-1. Automaattiset ilmoitukset
+1. Yleisin kehityskohde jota palautteista löytyy, on automaattisten ilmoitusten lisääminen. Tällä hetkellä käyttäjä joutuu manuaalisesti tarkistaa kasvien tilat sovelluksesta. 
 ## Toimenpiteet
 
 | Havainto ja merkitys | Toimenpide ja järjestys | Vastuu ja työmäärä | Onnistumiskriteeri ja tarkistustapa |
 |---|---|---|---|
-| Täydennä | Täydennä | Täydennä | Täydennä |
+| Automaattiset ilmoitukset tekevät kasvien tilojen seuraamisesta helpompaa | Täydennä | Täydennä | Täydennä |
