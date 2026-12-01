@@ -9,4 +9,4 @@ Leo Cousins, Misto Pantzar
 
 | Havainto ja merkitys | Toimenpide ja järjestys | Vastuu ja työmäärä | Onnistumiskriteeri ja tarkistustapa |
 |---|---|---|---|
-| Automaattiset ilmoitukset tekevät kasvien tilojen seuraamisesta helpompaa | Täydennä | Täydennä | Täydennä |
+| Automaattiset ilmoitukset tekevät kasvien tilojen seuraamisesta helpompaa | 1. Määritellään milloin automaattinen ilmoitus laukeaa (esim. siirtymä OK-tilasta ALERT-tilaan tai kosteuden pysyminen alle raja-arvon). 2. Toteutetaan ilmoituslogiikka ja selkeä ilmoitus-/yhteenvetonäkymä sovellukseen (analyzer.py ja app.py). 3. Testataan ilmoitusten toiminta sekä oletusrajoilla että liukusäätimiä säätämällä ja uutta dataa generoimalla. | Täydennä | Täydennä |
